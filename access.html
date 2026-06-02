@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <title>マロニエ亭</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!--ヘッダー-->
+  <header>
+    <h1><img src="images/logo.png" alt="マロニエ亭" class="logo"></h1>
+    <div id="header_contact"><a href="contact.html"><img src="images/btn_contact.jpg" alt="お問い合わせ" class="otoiawase"></a></div>
+    <nav id="global_navi">
+      <ul>
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="menyu.html">おすすめメニュー</a></li>
+        <li><a href="about.html">店舗について</a></li>
+        <li class="current"><a href="access.html">アクセス</a></li>
+        <li><a href="contact.html">お問い合わせ</a></li>
+      </ul>
+    </nav>
+  </header>
+  <!--/ヘッダー-->
+
+  <!--wrapper-->
+  <div id="wrapper">
+    <!--メイン-->
+    <div id="main">
+      <div id="breadcrumb">
+        <ol>
+          <li><a href="index.html">HOME</a></li>
+          <li>アクセス</li>
+        </ol>
+      </div>
+      <article>
+        <h1>マロニエ亭</h1>
+        <p class="lead">地元の人に愛される食堂！変わらない味を、変わらないやさしい値段で。</p>
+        <p>
+          駅からのアクセス<br>
+          JR身延線/東花輪駅（4.8km）<br>
+          車で約8分/駅からのバスもあります。
+        </p>
+        <section>
+          <h2>地元の人が教えたくなる、いつもの定食屋。</h2>
+          <section>
+            <h3>地図</h3>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3244.512335694887!2d138.47477767623627!3d35.59042667261664!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x601bf3fdc04c3d41%3A0xda699456b64f100c!2z44Oe44Ot44OL44Ko5Lqt!5e0!3m2!1sja!2sjp!4v1779630970297!5m2!1sja!2sjp" width="730" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </section>
+        </section>
+      </article>
+    </div>
+    <!--メイン-->
+    <!-- サイド -->
+     <aside id="sidebar">
+      <section id="side_banner">
+        <h2>関連リンク</h2>
+        <ul>
+          <li><a href="#" target="_blank"><img src="images/banner02.jpg" alt="マロニエブログ" class="link"></a></li>
+          <li><a href="https://www.uty.co.jp/" target="_blank"><img src="images/banner01.jpg"
+                alt="Uワク。UTY" class="link"></a></li>
+        </ul>
+      </section>
+      <section id="side_contact">
+        <h2>ご予約・お問い合わせ</h2>
+        <address><img src="images/mark_tel.png" alt="TEL">055-283-3713</address>
+        <p>受付時間 11:30〜14:00 17:00～21:00</p>
+        <p><a href="contact.html" class="contact_button">お問い合わせフォーム</a></p>
+      </section>
+    </aside>
+    <!-- /サイド -->
+  </div>
+  <!--/wrapper-->
+
+  <!--フッター-->
+  <footer>
+    <div id="footer_nav">
+      <ul>
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="menyu.html">おすすめメニュー</a></li>
+        <li><a href="about.html">店舗について</a></li>
+        <li><a href="access.html">アクセス</a></li>
+      </ul>
+    </div>
+    <small>&copy; 1987 maronie.</small>
+  </footer>
+  <!--/フッター-->
+
+</body>
+
+<script>
+  function createClover() {
+    const clover = document.createElement('div');
+    clover.className = 'clover';
+    clover.innerText = '🌸';
+
+    clover.style.left = Math.random() * 100 + 'vw';
+
+    document.body.appendChild(clover);
+
+    setTimeout(() => {
+      clover.remove();
+    }, 6000);
+  }
+
+  setInterval(createClover, 800);
+</script>
+
+</html>
